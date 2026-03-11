@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ClinicSignal | Demo Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../static/styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="../">
+          <span class="brand-mark">C</span>
+          <span>ClinicSignal</span>
+        </a>
+        <nav class="site-nav">
+          <a href="../">Overview</a>
+          <a href="./">Dashboard</a>
+          <a href="./">API</a>
+        </nav>
+      </header>
+      
+<main class="dashboard-page">
+  <section class="dashboard-hero">
+    <div>
+      <p class="eyebrow">Demo practice workspace</p>
+      <h1>Segmentation dashboard</h1>
+      <p class="hero-text">
+        A competitor-style mental-health ops screen, rebuilt as an original product around
+        consumer segmentation, measurement-based care, and revenue retention.
+      </p>
+    </div>
+    <div class="status-card">
+      <span class="status-dot"></span>
+      <p>Live demo dataset seeded for Railway deploy</p>
+    </div>
+  </section>
+
+  <section class="dashboard-metrics">
+    
+    <article class="metric-card">
+      <p>Patients Tracked</p>
+      <h2>6</h2>
+    </article>
+    
+    <article class="metric-card">
+      <p>High-Risk Patients</p>
+      <h2>2</h2>
+    </article>
+    
+    <article class="metric-card">
+      <p>Upcoming Sessions</p>
+      <h2>5</h2>
+    </article>
+    
+    <article class="metric-card">
+      <p>Segmentation Coverage</p>
+      <h2>6/6</h2>
+    </article>
+    
+    <article class="metric-card metric-card-accent">
+      <p>Average Assessment Score</p>
+      <h2>10.2</h2>
+    </article>
+  </section>
+
+  <section class="dashboard-grid">
+    <article class="panel panel-wide">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">Consumer segmentation</p>
+          <h2>Operational playbooks by patient type</h2>
+        </div>
+      </div>
+      <div class="segment-table">
+        
+        <div class="segment-row">
+          <div>
+            <h3>Intake Recovery</h3>
+            <p>People who showed intent but never finished booking.</p>
+          </div>
+          <div class="segment-meta">
+            <span>1 patients</span>
+            <strong>Fast follow-up, insurance clarification, and one-tap rescheduling.</strong>
+          </div>
+        </div>
+        
+        <div class="segment-row">
+          <div>
+            <h3>New Care</h3>
+            <p>Fresh patients who are most likely to churn in the first 30 days.</p>
+          </div>
+          <div class="segment-meta">
+            <span>1 patients</span>
+            <strong>Structured onboarding, assessment cadence, and expectation-setting.</strong>
+          </div>
+        </div>
+        
+        <div class="segment-row">
+          <div>
+            <h3>Active Care</h3>
+            <p>Engaged patients who need consistent attendance and symptom tracking.</p>
+          </div>
+          <div class="segment-meta">
+            <span>2 patients</span>
+            <strong>Session reminders, progress summaries, and measurement-based care.</strong>
+          </div>
+        </div>
+        
+        <div class="segment-row">
+          <div>
+            <h3>Dropout Risk</h3>
+            <p>Patients missing messages, visits, or showing worsening scores.</p>
+          </div>
+          <div class="segment-meta">
+            <span>1 patients</span>
+            <strong>Escalation routing, targeted outreach, and clinician alerts.</strong>
+          </div>
+        </div>
+        
+        <div class="segment-row">
+          <div>
+            <h3>Reactivation</h3>
+            <p>Previously disengaged patients who may return with the right outreach.</p>
+          </div>
+          <div class="segment-meta">
+            <span>1 patients</span>
+            <strong>Low-friction return offers and personalized check-in flows.</strong>
+          </div>
+        </div>
+        
+      </div>
+    </article>
+
+    <article class="panel">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">Upcoming sessions</p>
+          <h2>Today and next</h2>
+        </div>
+      </div>
+      <div class="schedule-list">
+        
+        <div class="schedule-item">
+          <strong>Maya Chen</strong>
+          <span>2026-03-12 09:00</span>
+          <p>intake-recovery · medium risk</p>
+        </div>
+        
+        <div class="schedule-item">
+          <strong>Andre Wallace</strong>
+          <span>2026-03-12 10:30</span>
+          <p>new-care · low risk</p>
+        </div>
+        
+        <div class="schedule-item">
+          <strong>Priya Shah</strong>
+          <span>2026-03-12 13:00</span>
+          <p>active-care · low risk</p>
+        </div>
+        
+        <div class="schedule-item">
+          <strong>Jordan Lee</strong>
+          <span>2026-03-12 15:30</span>
+          <p>dropout-risk · high risk</p>
+        </div>
+        
+      </div>
+    </article>
+
+    <article class="panel panel-wide">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">Action queue</p>
+          <h2>What the care team should do next</h2>
+        </div>
+      </div>
+      <div class="action-list">
+        
+        <div class="action-row">
+          <div>
+            <strong>Maya Chen</strong>
+            <p>intake-recovery · score 11.0</p>
+          </div>
+          <span class="risk-pill risk-medium">medium</span>
+          <p>Offer 1-tap intake completion</p>
+        </div>
+        
+        <div class="action-row">
+          <div>
+            <strong>Andre Wallace</strong>
+            <p>new-care · score 7.0</p>
+          </div>
+          <span class="risk-pill risk-low">low</span>
+          <p>Keep standard cadence</p>
+        </div>
+        
+        <div class="action-row">
+          <div>
+            <strong>Priya Shah</strong>
+            <p>active-care · score 4.0</p>
+          </div>
+          <span class="risk-pill risk-low">low</span>
+          <p>Keep standard cadence</p>
+        </div>
+        
+        <div class="action-row">
+          <div>
+            <strong>Jordan Lee</strong>
+            <p>dropout-risk · score 16.0</p>
+          </div>
+          <span class="risk-pill risk-high">high</span>
+          <p>Route to clinician after 2 missed touches</p>
+        </div>
+        
+        <div class="action-row">
+          <div>
+            <strong>Elena Torres</strong>
+            <p>reactivation · score 14.0</p>
+          </div>
+          <span class="risk-pill risk-high">high</span>
+          <p>Send return-to-care sequence</p>
+        </div>
+        
+        <div class="action-row">
+          <div>
+            <strong>Noah Patel</strong>
+            <p>active-care · score 9.0</p>
+          </div>
+          <span class="risk-pill risk-medium">medium</span>
+          <p>Keep standard cadence</p>
+        </div>
+        
+      </div>
+    </article>
+
+    <article class="panel">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">Problem solved</p>
+          <h2>Why segmentation matters</h2>
+        </div>
+      </div>
+      <p class="problem-copy">Segmentation solves the one-size-fits-all outreach problem. Instead of sending the same reminders and assessments to everyone, the clinic can match workflow to patient behavior, risk, and stage of care.</p>
+    </article>
+  </section>
+</main>
+
+    </div>
+  </body>
+</html>
